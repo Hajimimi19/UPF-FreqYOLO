@@ -1,0 +1,7 @@
+
+*.pth
+*.pt
+*.onnx
+runs/
+datasets/
+__pycache__/
